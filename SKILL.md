@@ -1,6 +1,6 @@
 ---
 name: ai-first-estimation
-description: Estimate cost and hours for software projects where development is fully delegated to AI agents (Claude Code, browser agents, MCP). Use when the user asks to estimate, quote, or price a project, feature list, or spec. Counts only pure human time — task setup, credentials/access, product decisions, production smoke-tests, acceptance — never AI working time. Flags incompressible blocks: live payments, app store reviews, E2E stabilization, PM overhead.
+description: Estimate cost and hours for software projects where development is fully delegated to AI agents — model-agnostic, works with Claude, GPT, Gemini, Llama, Grok, DeepSeek, Mistral, Qwen, Nova, Phi, Command, Jamba, or any other coding/browser agent (Claude Code, GPT/Codex agents, Gemini CLI, browser agents, MCP). Use when the user asks to estimate, quote, or price a project, feature list, or spec. Counts only pure human time — task setup, credentials/access, product decisions, production smoke-tests, acceptance — never AI working time. Flags incompressible blocks: live payments, app store reviews, E2E stabilization, PM overhead.
 ---
 # AI-First Project Estimation
 Estimate software projects under the assumption that **development is fully delegated to AI agents** (Claude Code, browser agents like Claude in Chrome, MCP tools, skills). The human does not write code. Bill only pure human time.
